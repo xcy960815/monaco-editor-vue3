@@ -1,6 +1,6 @@
 {
   "name": "vue3-monaco-editor",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "description": "A lightweight Monaco Editor component library for Vue 3.",
   "main": "dist/vue3-monaco-editor.umd.js",
   "module": "dist/vue3-monaco-editor.es.js",
